@@ -1,5 +1,3 @@
-# Setups
-
 A list of the created setups.
 
 ## local
