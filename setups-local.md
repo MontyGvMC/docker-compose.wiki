@@ -46,6 +46,5 @@ Enough to cover most of your message queueing needs. Inspect & configure with th
 
 # Open issues
 
-1. Something is strange with the docker volumes. Somewhat in the system creates unnamed volumes. Suspecting redis or redis commander.
-2. pgAdmin4 can not be preconnected to the postgres server
-3. pgAdmin4 needs an email as user name
+1. pgAdmin4 can not be preconnected to the postgres server
+2. pgAdmin4 needs an email as user name
